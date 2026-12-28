@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/34216036-e727-4054-b93f-834d71eb6ec0>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 6ec5f6ee-b93e-4e4d-9dd1-a2e9e695e0e0
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 6ec5f6ee-b93e-4e4d-9dd1-a2e9e695e0e0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> d92676e8-3877-438c-ad0e-33ea996b3d50
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/d92676e8-3877-438c-ad0e-33ea996b3d50>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d8ceac83-4148-4bdf-8ed7-3e0bd9ff865e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    reportPoints: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - reportPoints: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input bool reportPoints

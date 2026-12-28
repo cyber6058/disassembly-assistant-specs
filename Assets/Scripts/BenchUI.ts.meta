@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/d625d661-bb4b-47d0-96db-f9fad1c45fa8>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> de22132c-f9bc-4aa6-9591-a198a1f36ffd
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> de22132c-f9bc-4aa6-9591-a198a1f36ffd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 582dd895-100e-4d45-b21f-38d167006c3b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/582dd895-100e-4d45-b21f-38d167006c3b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 89b9f2fb-267d-474c-8477-48322eaca283
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    caption: false
+    textSize: false
+    widthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - caption: Simulated parts · No camera recognition
+      widthCm: !<float> 34.000000
+      textSize: !<float> 30.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string caption = "Simulated parts · No camera recognition"'
+    - // @input float widthCm = 34
+    - // @input float textSize = 30

@@ -1,0 +1,24 @@
+# Generated editor state, local tooling, keys and output
+/Cache/
+/Support/
+/Workspaces/
+/PluginsUserPreferences/
+/Plugins/
+/.codex/
+/.cursor/
+/.vscode/
+/.agents/
+/.clad/
+/.claude/
+.mcp.json
+ls-live-instance.json*
+leaf_plugin_settings.json
+.virtual-scene.json
+spk_debug_key.pem
+*.lock
+*.key
+*.pem
+*.env
+*.log
+.DS_Store
+Thumbs.db

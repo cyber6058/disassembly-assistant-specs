@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/255b8019-2e7f-4bb4-b45a-05ba82a8b3ed>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 0643a453-f7e4-49e9-94c5-5164c5c745dd
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 0643a453-f7e4-49e9-94c5-5164c5c745dd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 43e6fedb-1cbc-4c7e-8ca5-3672ce82772b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/43e6fedb-1cbc-4c7e-8ca5-3672ce82772b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 2e143aa6-d87a-4fa0-a76a-7fb9f3c2b113
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    debugColliders: false
+    eye: false
+    material: false
+    snapRadius: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      eye: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      snapRadius: 2.850000
+      debugColliders: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.Material material
+    - // @input SceneObject eye
+    - // @input float snapRadius = 2.85
+    - // @input bool debugColliders
